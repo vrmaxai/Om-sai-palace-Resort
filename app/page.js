@@ -52,12 +52,12 @@ const CLIENT_CONFIG = {
   logoInitials: "OS",
   // TODO: yahan client ka asli Google write-review link / Place ID replace kar sakte hain
   googleReviewUrl:
-    "https://search.google.com/local/writereview?placeid=REPLACE_WITH_CLIENT_PLACE_ID",
+    "https://search.google.com/local/writereview?placeid=ChIJCdaWJOSp8jkRHOPD8X2ssXI",
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Om+Sai+Palace+%26+Resort+Mohammadpur+Korji+Rd+near+Ram+Janki+Chowk+Patna+Bihar+801105",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
-  facebookUrl: "",
+  instagramUrl: "https://www.instagram.com/omsaipalacerandresort?bqrl=MTN5eXNxb2Jtc3Zlbg==",
+  facebookUrl: "https://www.facebook.com/share/1JA2xUwQNB/",
   websiteUrl: "",
   googlePageUrl:
     "https://www.google.com/maps/search/?api=1&query=Om+Sai+Palace+%26+Resort+Mohammadpur+Korji+Rd+Patna+Bihar+801105",
